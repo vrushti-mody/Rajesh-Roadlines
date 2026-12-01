@@ -108,7 +108,7 @@ window.RRPL_DATA = {
     tagline: "Providing a reliable service since 1969",
     experience: "50+ years of experience in field transportation",
     founderVision: "Late Shri N.D. Somaiya established the vision of “Value for Money” for customers, which is now the rule of the day.",
-    image: { src: "assets/photos/about-since-1969.jpg", remote: "https://rajeshrpl.in/wp-content/uploads/2021/09/Untitled-3-02.jpg", alt: "Archive photo of an early Rajesh public carrier truck" },
+    image: { src: "assets/photos/about-since-1969.jpg", alt: "Archive photo of an early Rajesh public carrier truck" },
     vision: [
       "To be acknowledged as the best ‘Partner of Choice’ in transportation and supply chain solutions.",
       "To be the first ‘Responsible Care’ recognised transport organisation."
@@ -130,13 +130,13 @@ window.RRPL_DATA = {
   /* Wording follows the old site's Man | Driver, Machine | Fleet, Terrain | Route lists. */
   approach: [
     { key: "man", title: "Driver", label: "Man",
-      image: { src: "assets/photos/man-driver.jpg", remote: "https://rajeshrpl.in/wp-content/uploads/2021/10/IMG_9486-scaled.jpg", alt: "RRPL drivers in safety helmets in front of a Rajesh Roadlines truck" },
+      image: { src: "assets/photos/man-driver.jpg", alt: "RRPL drivers in safety helmets in front of a Rajesh Roadlines truck" },
       points: ["Training for discipline", "Driving assessment", "Chemical licence", "Fatigue management", "Reduced night driving", "Ownership for safety", "The mentor treatment"] },
     { key: "machine", title: "Fleet", label: "Machine",
-      image: { src: "assets/photos/machine-fleet.jpg", remote: "https://rajeshrpl.in/wp-content/uploads/2021/10/photo_2021-10-13_17-13-48.jpg", alt: "Two RRPL Ashok Leyland trucks at the yard" },
+      image: { src: "assets/photos/machine-fleet.jpg", alt: "Two RRPL Ashok Leyland trucks at the yard" },
       points: ["Fleet maintenance", "Proactive maintenance", "Regulatory documents", "GPS surveillance", "Right driver selection", "Upgrading driver knowledge", "SOP checks before every journey"] },
     { key: "terrain", title: "Route", label: "Terrain",
-      image: { src: "assets/photos/terrain-route.jpg", remote: "https://rajeshrpl.in/wp-content/uploads/2021/09/Untitled-3-26-570x430.jpg", alt: "Loaded RRPL truck passing an elephant on a forest road" },
+      image: { src: "assets/photos/terrain-route.jpg", alt: "Loaded RRPL truck passing an elephant on a forest road" },
       points: ["Time and distance study", "Journey management plan", "Identifying route black spots", "Route survey for high-value and hazardous cargo", "Emergency route support set up", "GPS control of route deviations", "Saving diesel and avoiding tolls"] }
   ],
 
@@ -158,7 +158,7 @@ window.RRPL_DATA = {
 
   /* News shown on the page. When the platform is live, its /api/public/updates feed is shown instead. */
   news: [
-    { date: "13 November", title: "Mahindra Rising Star: Jigar Somaiya", text: "Director Jigar Somaiya recognised as a Mahindra Rising Star.", url: "https://rajeshrpl.in/news-updates/" }
+    { date: "13 November", title: "Mahindra Rising Star: Jigar Somaiya", text: "Director Jigar Somaiya recognised as a Mahindra Rising Star." }
   ],
 
   hero: [
@@ -209,3 +209,134 @@ window.RRPL_DATA = {
     { title: "Mahindra Mpower", text: "Certificate presentation", img: "award-10" }
   ]
 };
+
+/* ------------------------------------------------------------------
+ * Added for the multi-page site (Dec 2026).
+ * Anything marked "confirm" is shown with a yellow Sample tag while
+ * RRPL_CONFIG.showSampleNotes is true. Replace it, then set confirm: false.
+ * ------------------------------------------------------------------ */
+Object.assign(window.RRPL_DATA, {
+
+  /* One authoritative fact sheet (About page). The AI-visibility audit found 1969 on the site and
+     LinkedIn but 1988 in a company presentation and a corporate listing. Both can be true: the
+     business began in 1969 and the private limited company was incorporated later. State it plainly. */
+  factSheet: [
+    { label: "Legal name", value: "Rajesh Roadlines Pvt. Ltd." },
+    { label: "Short name", value: "RRPL" },
+    { label: "Business started", value: "1969, by Late Shri N.D. Somaiya, carrying on the legacy of Rajesh Roadways" },
+    { label: "Incorporated as a private limited company", value: "1988", confirm: "Corporate listings show 1988; confirm the date and add the CIN" },
+    { label: "CIN", value: "To be added", confirm: "Add the Corporate Identification Number from the MCA record" },
+    { label: "Corporate office", value: "1002, 10th Floor, 360 Degree Business Park, next to R Mall, LBS Road, Mulund West, Mumbai 400080" },
+    { label: "Registered office", value: "399, Narshi Natha Street, Katha Bazar, Mumbai 400009" },
+    { label: "Phone", value: "022-6228 4444", href: "tel:+912262284444" },
+    { label: "Email", value: "info@rajeshrpl.in", href: "mailto:info@rajeshrpl.in" },
+    { label: "States served", value: "Maharashtra (Mumbai, Navi Mumbai, Konkan), Goa, Gujarat" },
+    { label: "Offices and delivery points", value: "32 listed locations", confirm: "The old site also said 35 hubs and 30 branches; confirm one figure" },
+    { label: "Fleet", value: "1 t pick-ups to 40 ft trailers and 25 to 35 t gas tankers; 100+ GPS-enabled vehicles", confirm: "LinkedIn says 100+ owned and 180+ attached vehicles; confirm current counts" },
+    { label: "Employees", value: "60+", confirm: "Confirm the current headcount" },
+    { label: "Warehousing", value: "33,000+ sq. ft.", confirm: "The old homepage showed 24,200 sq. ft.; confirm" },
+    { label: "Service lines", value: "Full and part loads, parcel logistics, hazardous chemicals in packs, primary and secondary distribution, warehousing, C&F, freight forwarding, EXIM and ISO tanks" },
+    { label: "Updated", value: "December 2026" }
+  ],
+
+  /* Detailed service pages (Services page). Keep every claim something RRPL can show evidence for. */
+  serviceDetails: [
+    { id: "hazardous", title: "Hazardous chemicals in packs", icon: "haz",
+      summary: "Paints, solvents, acids, alkalis and other dangerous goods in drums, carboys, IBCs and cartons, moved by licensed drivers in vehicles checked before every trip.",
+      who: "Chemical, paint, coatings, pharma-ingredient and speciality manufacturers and their distributors.",
+      cargo: ["Flammable liquids such as paints, inks and solvents", "Corrosives such as acids and alkalis", "Other classes after an MSDS check by the hazmat desk"],
+      coverage: "All lanes between Gujarat, Mumbai, Konkan and Goa.",
+      process: ["Send the MSDS; our hazmat desk checks the UN number and packing", "We confirm the vehicle and a driver with a hazardous-goods licence", "Labels, TREM card and documents checked at loading", "GPS-monitored trip on a planned route, with the emergency response plan on board"],
+      safety: ["ADR classification of chemical cargo", "Product identifiers for chemicals", "In-house emergency response plan", "Route survey for high-value and hazardous cargo", "Reduced night driving and fatigue management"],
+      tool: { href: "tools.html#hazmat", label: "Check your UN number" } },
+    { id: "ftl", title: "Full truck loads", icon: 3,
+      summary: "A dedicated vehicle from your plant to one or more drop points, from a 1 tonne pick-up to a 40 ft triple-axle trailer.",
+      who: "Factories and distributors moving full loads plant to depot, or depot to a large customer.",
+      cargo: ["Palletised and loose cargo", "Drums and IBCs", "Machinery on platform trucks", "Containers on 20 ft and 40 ft trailers"],
+      coverage: "Any lane between our four regions; other destinations on request.",
+      process: ["Tell us the load, the route and the date", "We confirm the vehicle size (try the 3D load planner first)", "Vehicle placed for loading, LR issued", "GPS tracking until delivery and proof of delivery"],
+      safety: ["Own garage and in-house technical team", "SOP checks before every journey", "GPS control of route deviations"],
+      tool: { href: "tools.html#planner", label: "Plan your load in 3D" } },
+    { id: "parcel", title: "Part loads and parcel logistics", icon: 6,
+      summary: "Book a few cartons or a few tonnes at any branch. We consolidate by lane and deliver from the destination branch or to your door.",
+      who: "Traders, dealers and small manufacturers who do not fill a truck.",
+      cargo: ["Cartons, bags and bundles", "Small drums and carboys (hazardous with MSDS)", "Spares and high-priority parcels"],
+      coverage: "32 offices and delivery points, including door-step delivery towns in Konkan.",
+      process: ["Drop at a branch or ask for a pickup before the cut-off", "LR issued with branch code and LR number", "Overnight line haul on scheduled lanes", "Collect at the branch or receive door-step delivery"],
+      safety: ["Consignments kept safe in transit", "Real-time MIS on cargo in transit"],
+      tool: { href: "tools.html#bookby", label: "See today's book-by time" } },
+    { id: "distribution", title: "Primary and secondary distribution", icon: 4,
+      summary: "Plant to depot, and depot to dealer, on a fixed schedule so your dealers know when stock arrives.",
+      who: "FMCG, paint and building-material brands with dealer networks along the west coast.",
+      cargo: ["FMCG", "Paints and coatings", "Hardware and building materials"],
+      coverage: "Dealer towns across Mumbai, Konkan, Goa and Gujarat; partner delivery beyond.",
+      process: ["Share your dealer list (try the dealer map)", "We agree routes, days and cut-offs", "Scheduled dispatches with delivery confirmation", "Monthly report: shipments, on-time percentage and exceptions"],
+      safety: ["Strict non-conformance management", "Transparent pricing"],
+      tool: { href: "tools.html#dealers", label: "Map your dealers" } },
+    { id: "warehousing", title: "Warehousing and C&F", icon: 2,
+      summary: "Stock held close to the market, dispatched on order, with carrying and forwarding agency services for brand owners.",
+      who: "Brands that need stock in Goa, Konkan or Gujarat without running their own depot.",
+      cargo: ["FMCG and packaged goods", "Paints and chemicals in packs", "Spares"],
+      coverage: "33,000+ sq. ft. of warehousing", coverageConfirm: "Confirm the warehouse locations and area",
+      process: ["Inward, count and store", "Pick and pack on your order", "Dispatch on our own lanes", "Stock and dispatch reports"],
+      safety: ["Go-Green way of working", "Safety of men, material and money"],
+      tool: { href: "contact.html#quote", label: "Ask for a warehousing quote" } },
+    { id: "forwarding", title: "Clearing, forwarding and freight forwarding", icon: 1,
+      summary: "We receive, hold and forward goods on behalf of manufacturers, and book consignments end to end on full or part loads.",
+      who: "Manufacturers who want one partner from factory gate to the customer.",
+      cargo: ["Any cargo we carry on our own lanes"],
+      coverage: "Gujarat, Mumbai, Konkan and Goa.",
+      process: ["Receive goods from the plant", "Hold and consolidate", "Forward by the right vehicle", "Deliver and report"],
+      safety: ["Experienced staff", "Round-the-clock support"],
+      tool: { href: "contact.html#quote", label: "Ask for a quote" } },
+    { id: "exim", title: "EXIM logistics and ISO tanks", icon: 5,
+      summary: "Container and ISO-tank moves between factories, ports and container freight stations on 20 ft and 40 ft trailers.",
+      who: "Exporters and importers of chemicals and general cargo.",
+      cargo: ["20 ft and 40 ft containers", "ISO tanks", "Gas tankers (25, 31 and 35 t)"],
+      coverage: "Ports and container stations serving our corridor", coverageConfirm: "Name the ports and stations RRPL serves",
+      process: ["Share the booking and the container details", "Trailer placed at the port or station", "Factory stuffing or de-stuffing", "Return of the empty container"],
+      safety: ["Regulatory documents checked", "Emergency route support set up"],
+      tool: { href: "tools.html#eway", label: "Check your documents" } }
+  ],
+
+  /* FAQs: shown on the FAQs page, used by Ask RRPL, and published as FAQPage structured data. */
+  faqs: [
+    { cat: "Tracking", q: "How do I track my consignment?", a: "Go to Track LR and enter the branch code and LR number printed on your consignment note (LR). You can also ask for WhatsApp updates on the same page, or call the booking branch.", k: "track tracking status where consignment lr" },
+    { cat: "Tracking", q: "Where do I find the LR number and branch code?", a: "Both are printed on the consignment note (LR) we give you at booking. If you do not have it, ask the consignor or call 022-6228 4444 with the invoice number.", k: "lr number branch code bilty consignment note" },
+    { cat: "Tracking", q: "What do Paid, To pay and TBB mean on my LR?", a: "Paid: freight was paid at booking. To pay: the consignee pays the freight at delivery. TBB (to be billed): freight is billed to an account customer.", k: "paid to pay tbb lr type freight payment" },
+    { cat: "Booking", q: "What is the latest time I can book for tonight's dispatch?", a: "It depends on the lane. Use the Book-by tool: choose your town and the destination and it counts down to the cut-off and shows the expected delivery day.", k: "cut off cutoff book by time tonight dispatch latest" },
+    { cat: "Booking", q: "How long does delivery take?", a: "It depends on the lane and the town. The Book-by tool shows the expected delivery day for your towns, or call the booking branch. Door-step delivery towns and heavy monsoon days can take longer.", k: "how long delivery days transit time reach when" },
+    { cat: "Booking", q: "How do I book a pickup?", a: "Use the Pickup request on the Tools page: fill it in and it opens WhatsApp with your request ready to send. You can also use the form on the Contact page or call the nearest branch.", k: "pickup pick up collect book booking" },
+    { cat: "Booking", q: "Do you carry part loads or only full trucks?", a: "Both. Book a few cartons at any branch, or a full vehicle from a 1 tonne pick-up to a 40 ft trailer.", k: "part load ltl ftl full truck small parcel cartons" },
+    { cat: "Booking", q: "Can I get a contract rate?", a: "Yes. Send your lanes, monthly volume and cargo type through the Contract rate form on the Tools page and our team will call you.", k: "rate price contract cost freight charges quote tariff" },
+    { cat: "Hazardous goods", q: "Do you carry hazardous chemicals?", a: "Yes, in packs: drums, carboys, IBCs and cartons. We need the MSDS, a TREM card, class labels and UN numbers on every package. Check your product's UN number with the hazardous pre-check before you book.", k: "hazardous chemical dangerous goods msds un acid paint solvent" },
+    { cat: "Hazardous goods", q: "What will RRPL never carry?", a: "The hazardous pre-check on the Tools page shows what we carry, carry with conditions, or refuse. For a product that is not listed, send the MSDS and our hazmat desk will confirm before you book.", k: "refuse not carry explosives radioactive chlorine banned" },
+    { cat: "Documents", q: "Do I need an e-way bill?", a: "It depends on the value of the consignment, the states it moves between and the goods. Use the e-way bill check on the Tools page and confirm with your CA.", k: "eway e-way bill ewaybill gst 50000 limit" },
+    { cat: "Documents", q: "Which documents should travel with the goods?", a: "A tax invoice or delivery challan, the e-way bill when required, GSTINs of both parties, and for hazardous goods the MSDS, TREM card and labels. The document check on the Tools page builds the list for your shipment.", k: "documents invoice challan papers required" },
+    { cat: "Coverage", q: "Which areas do you cover?", a: "Mumbai and Navi Mumbai, the Konkan coast in Sindhudurg, Goa and Gujarat, through 32 offices and delivery points. Search the Branch directory for your town; for other towns, ask us.", k: "areas cover network towns states where deliver" },
+    { cat: "Coverage", q: "What is door-step delivery?", a: "Some towns have no RRPL office. We deliver there to your door from the nearest branch, usually one day after the branch delivery day.", k: "door step doorstep delivery no office" },
+    { cat: "Claims", q: "What should I do if goods arrive damaged or short?", a: "Write the damage or shortage on the delivery receipt before you sign, take photos, and report it on the Report a problem page with the LR number. Our team will call you.", k: "damage damaged short shortage claim complaint problem missing" },
+    { cat: "Claims", q: "Is my cargo insured?", a: "Ask our team about insurance cover when you book, and share the invoice value. For high-value cargo we plan the route and vehicle with you before dispatch.", k: "insurance insured cover risk" },
+    { cat: "General", q: "What are your office hours?", a: "Monday to Friday 8:00 am to 7:00 pm, and Saturday 10:00 am to 5:00 pm. Branch hours can differ; call the branch.", k: "hours timing open office time sunday" },
+    { cat: "General", q: "Do you have warehousing?", a: "Yes: distribution warehousing and C&F services, with 33,000+ sq. ft. of space. Ask for a warehousing quote on the Contact page.", k: "warehouse warehousing storage godown c&f" }
+  ],
+
+  /* Careers page. Roles below are EXAMPLES until HR confirms them (confirm: true shows the Sample tag). */
+  careers: {
+    intro: "We have moved goods along the west coast since 1969. Many of our drivers and branch staff have been with us for years, and we invest in training: discipline, driving assessment, chemical licences and the mentor treatment for new drivers.",
+    why: ["Training for discipline and safe driving, with driving assessments", "Chemical licence training for hazardous-goods drivers", "Fatigue management and reduced night driving", "Our own garage and technical team", "Branches from Ahmedabad to Margao, so you can work close to home", "A family-run company with leadership on the ground"],
+    roles: [
+      { title: "Heavy vehicle driver", place: "Mumbai, Bhiwandi, Ankleshwar", type: "Full time", text: "Heavy transport vehicle licence. Hazardous-goods endorsement preferred, or we will train you for it.", confirm: true },
+      { title: "Branch operations executive", place: "Verna, Goa", type: "Full time", text: "Booking, LR entry, loading and delivery planning. Konkani or Marathi and basic computer skills.", confirm: true },
+      { title: "Fleet maintenance technician", place: "Own garage", type: "Full time", text: "Diesel engine and preventive maintenance experience on Tata or Ashok Leyland vehicles.", confirm: true },
+      { title: "Accounts and billing assistant", place: "Corporate office, Mulund", type: "Full time", text: "GST invoicing, e-way bills and customer accounts. Tally experience helps.", confirm: true }
+    ]
+  },
+
+  /* Current, publishable certificates (Certifications page). Add each with an image in assets/awards/.
+     The section stays hidden until this list has entries. Example: { title: "ISO 9001:2015", issuer: "…", valid: "2027", img: "cert-iso" } */
+  certificates: [],
+
+  /* Named customer quotes, used only with written permission. Hidden until filled. */
+  testimonials: []
+});

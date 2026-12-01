@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rajeshrpl.in/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://rajeshrpl.in/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/about.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/services.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/tracking.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/tools.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/branches.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/faqs.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/certifications.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/careers.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/contact.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://rajeshrpl.in/report-a-problem.html</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

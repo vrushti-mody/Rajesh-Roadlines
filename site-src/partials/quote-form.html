@@ -1,0 +1,36 @@
+<form id="quote-form" class="form" novalidate>
+  <fieldset class="seg">
+    <legend class="sr-only">Request type</legend>
+    <input type="radio" id="q-type-quote" name="type" value="Quote" checked><label for="q-type-quote">Quote</label>
+    <input type="radio" id="q-type-pickup" name="type" value="Pickup"><label for="q-type-pickup">Pickup</label>
+  </fieldset>
+  <div class="row2">
+    <div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" autocomplete="organization"></div>
+  </div>
+  <div class="row2">
+    <div class="field"><label for="q-phone">Mobile</label><input id="q-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+    <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+  </div>
+  <div class="row2">
+    <div class="field"><label for="q-from">From (town)</label><input id="q-from" name="from" required list="towns"></div>
+    <div class="field"><label for="q-to">To (town)</label><input id="q-to" name="to" required list="towns"></div>
+  </div>
+  <div class="row3">
+    <div class="field"><label for="q-goods">Goods</label><input id="q-goods" name="goods" placeholder="e.g. paint in drums"></div>
+    <div class="field"><label for="q-weight">Weight (kg)</label><input id="q-weight" name="weight" type="number" min="1" inputmode="numeric"></div>
+    <div class="field"><label for="q-pkgs">Packages</label><input id="q-pkgs" name="packages" type="number" min="1" inputmode="numeric"></div>
+  </div>
+  <div class="row2">
+    <div class="field pickup-only"><label for="q-date">Pickup date</label><input id="q-date" name="date" type="date"></div>
+    <div class="field check"><input id="q-haz" name="hazardous" type="checkbox"><label for="q-haz">Hazardous goods (we will ask for the MSDS)</label></div>
+  </div>
+  <div class="field"><label for="q-notes">Anything else</label><textarea id="q-notes" name="notes" rows="3"></textarea></div>
+  <div class="hp" aria-hidden="true"><label for="q-website">Leave empty</label><input id="q-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="form-actions">
+    <button class="btn btn-primary" type="submit" data-i18n="send_btn">Send request</button>
+    <button class="btn btn-ghost-dark" type="button" id="q-wa" data-i18n="send_wa">Send on WhatsApp</button>
+  </div>
+  <p class="form-status" id="q-status" role="status"></p>
+  <datalist id="towns"></datalist>
+</form>

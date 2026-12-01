@@ -1,0 +1,13 @@
+# Old WordPress addresses -> pages of the new site
+/tracking/              /tracking.html              301
+/tracking               /tracking.html              301
+/request-a-quote/       /contact.html#quote         301
+/pan-india-network/     /branches.html              301
+/global-networks/       /branches.html              301
+/contact/               /contact.html               301
+/about-company/         /about.html                 301
+/our-team/              /about.html#leadership      301
+/fleets/                /about.html#fleet           301
+/news-updates/          /index.html#news            301
+/mahindra-rising-star-jigar-somaiya/  /index.html#news  301
+/wp-content/uploads/2021/11/RRPL-without-clientele.pdf  /assets/RRPL-company-profile.pdf  301

@@ -1,0 +1,295 @@
+<nav class="subnav" aria-label="Tool groups">
+  <div class="wrap subnav-inner">
+    <a href="#bookby" data-i18n="tools_h1">Shipper tools</a>
+    <a href="#planner" data-i18n="planner_title">3D load planner</a>
+    <a href="#dealers" data-i18n="grow_title">Grow</a>
+  </div>
+</nav>
+
+<!-- ============ Shipper tools ============ -->
+<section class="section tool-section" id="shipper" aria-labelledby="shipper-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow eyebrow-dark">Before you book</p><h2 id="shipper-h" data-i18n="tools_h1">Shipper tools</h2></div>
+      <p class="section-note">Cut-offs, documents, hazardous checks and requests that go straight to our team on WhatsApp.</p>
+    </div>
+    <div class="tabset" data-tabset>
+      <div class="tabbar" role="tablist" aria-label="Shipper tools">
+        <button role="tab" type="button" data-tab="bookby" data-i18n="bookby_title">Book-by countdown</button>
+        <button role="tab" type="button" data-tab="eway" data-i18n="eway_title">E-way bill and documents</button>
+        <button role="tab" type="button" data-tab="hazmat" data-i18n="haz_title">Hazardous pre-check</button>
+        <button role="tab" type="button" data-tab="pickup" data-i18n="pickup_title">Pickup request</button>
+        <button role="tab" type="button" data-tab="rate" data-i18n="rate_title">Contract rate</button>
+      </div>
+
+      <!-- Book-by -->
+      <div class="tabpanel" role="tabpanel" id="bookby">
+        <div class="tool-2col">
+          <form class="form form-card" id="bb-form" novalidate>
+            <h3 data-i18n="bookby_title">Book-by countdown</h3>
+            <p class="muted">Choose where it starts and where it goes. The clock counts down to tonight's cut-off at the booking branch.</p>
+            <div class="field"><label for="bb-from">Booking branch</label><select id="bb-from"></select></div>
+            <div class="field"><label for="bb-to">Deliver to (town)</label><input id="bb-to" list="places" value="Verna" autocomplete="off"></div>
+            <div class="chip-row" aria-label="Try a town">
+              <button type="button" class="chip" data-bb="Verna">Verna</button><button type="button" class="chip" data-bb="Kasal">Kasal</button>
+              <button type="button" class="chip" data-bb="Vapi">Vapi</button><button type="button" class="chip" data-bb="Ratnagiri">Ratnagiri</button>
+            </div>
+          </form>
+          <div class="bb-clock" id="bb-out" aria-live="polite"></div>
+        </div>
+        <p class="tool-foot">Cut-off times are set by RRPL operations. Times are India Standard Time. No dispatch or delivery on Sundays.</p>
+      </div>
+
+      <!-- E-way -->
+      <div class="tabpanel" role="tabpanel" id="eway" hidden>
+        <div class="tool-2col">
+          <form class="form form-card" id="ew-form" novalidate>
+            <h3 data-i18n="eway_title">E-way bill and documents</h3>
+            <div class="chip-row" aria-label="Try an example">
+              <button type="button" class="chip" data-ew='{"from":"MH","to":"GA","value":40000,"purpose":"sale"}'>₹40,000 Mumbai → Goa</button>
+              <button type="button" class="chip" data-ew='{"from":"MH","to":"GA","value":85000,"purpose":"sale"}'>₹85,000 Mumbai → Goa</button>
+              <button type="button" class="chip" data-ew='{"from":"GA","to":"GA","value":85000,"purpose":"sale"}'>Goa → Goa</button>
+              <button type="button" class="chip" data-ew='{"from":"GJ","to":"MH","value":20000,"purpose":"job-work"}'>Job work</button>
+              <button type="button" class="chip" data-ew='{"from":"GJ","to":"GA","value":120000,"purpose":"sale","hazardous":true,"distance":780}'>Hazardous</button>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="ew-from">From state</label><select id="ew-from" name="from"><option value="MH">Maharashtra</option><option value="GA">Goa</option><option value="GJ">Gujarat</option><option value="OTHER">Other state</option></select></div>
+              <div class="field"><label for="ew-to">To state</label><select id="ew-to" name="to"><option value="MH">Maharashtra</option><option value="GA" selected>Goa</option><option value="GJ">Gujarat</option><option value="OTHER">Other state</option></select></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="ew-value">Consignment value incl. GST (₹)</label><input id="ew-value" name="value" type="number" min="0" step="1000" value="40000" inputmode="numeric"></div>
+              <div class="field"><label for="ew-purpose">Reason for moving</label><select id="ew-purpose" name="purpose"><option value="sale">Sale</option><option value="job-work">Job work</option><option value="branch-transfer">Branch or stock transfer</option><option value="return">Sales return</option><option value="other">Other (no sale)</option></select></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="ew-km">Distance (km)</label><input id="ew-km" name="distance" type="number" min="0" inputmode="numeric" placeholder="e.g. 590"></div>
+              <div class="field check"><input id="ew-haz" name="hazardous" type="checkbox"><label for="ew-haz">Hazardous goods</label></div>
+            </div>
+            <details class="more-opts"><summary>More options</summary>
+              <div class="checks">
+                <label><input type="checkbox" name="notifiedGoods" id="ew-notified"> Goods on Goa's notified or Gujarat's specified list</label>
+                <label><input type="checkbox" name="intraCity" id="ew-city"> Pickup and delivery in the same city (Gujarat)</label>
+                <label><input type="checkbox" name="overDimensional" id="ew-odc"> Over-dimensional cargo</label>
+                <label><input type="checkbox" name="b2b" id="ew-b2b" checked> Both parties GST-registered (B2B)</label>
+                <label><input type="checkbox" name="supplierAboveEInvoiceLimit" id="ew-einv"> Supplier turnover above ₹5 crore (e-invoice)</label>
+              </div>
+            </details>
+          </form>
+          <div class="tool-out" id="ew-out" aria-live="polite"></div>
+        </div>
+        <p class="tool-foot">General guidance under CGST Rule 138, not tax advice: confirm with your CA.</p>
+      </div>
+
+      <!-- Hazmat -->
+      <div class="tabpanel" role="tabpanel" id="hazmat" hidden>
+        <div class="tool-2col">
+          <div>
+            <form class="form form-card" id="hz-form" novalidate>
+              <h3 data-i18n="haz_title">Hazardous pre-check</h3>
+              <p class="muted">Enter the UN number from the MSDS (section 14), or the product name.</p>
+              <div class="inline-form">
+                <label class="sr-only" for="hz-q">UN number or product</label>
+                <input id="hz-q" class="search" placeholder="e.g. UN1263 or acetone" autocomplete="off">
+                <button class="btn btn-ink" type="submit" data-i18n="check_btn">Check</button>
+              </div>
+              <div class="chip-row" aria-label="Try one">
+                <button type="button" class="chip" data-hz="UN1263">UN1263 paint</button>
+                <button type="button" class="chip" data-hz="UN1830">UN1830 acid</button>
+                <button type="button" class="chip" data-hz="UN1017">UN1017 chlorine</button>
+              </div>
+            </form>
+            <div class="tool-out" id="hz-out" aria-live="polite"></div>
+          </div>
+          <div class="form-card">
+            <h3>Checklist before you book</h3>
+            <ul class="checklist" id="hz-checklist">
+              <li><label><input type="checkbox"> UN number and proper shipping name from the MSDS</label></li>
+              <li><label><input type="checkbox"> Hazard class and packing group</label></li>
+              <li><label><input type="checkbox"> MSDS with all 16 sections, current revision</label></li>
+              <li><label><input type="checkbox"> TREM card (transport emergency card) for each product</label></li>
+              <li><label><input type="checkbox"> Class label and UN number on every package</label></li>
+              <li><label><input type="checkbox"> UN-approved packaging suited to the packing group, closed and leak-free</label></li>
+              <li><label><input type="checkbox"> Quantity and weight per package on the invoice</label></li>
+            </ul>
+            <p class="check-progress" id="hz-progress">0 of 7 ready</p>
+            <h3 class="mt">What RRPL never carries</h3>
+            <p class="muted" id="hz-refused"></p>
+            <details class="more-opts"><summary>See the full product list</summary><div class="table-wrap"><table class="table table-sm" id="hz-table"></table></div></details>
+          </div>
+        </div>
+        <p class="tool-foot">The hazmat desk confirms every new product from its MSDS before booking.</p>
+      </div>
+
+      <!-- Pickup -->
+      <div class="tabpanel" role="tabpanel" id="pickup" hidden>
+        <div class="tool-2col">
+          <form class="form form-card" id="pu-form" novalidate>
+            <h3 data-i18n="pickup_title">Pickup request</h3>
+            <div class="row2">
+              <div class="field"><label for="pu-name">Your name</label><input id="pu-name" name="name" required autocomplete="name"></div>
+              <div class="field"><label for="pu-phone">Mobile</label><input id="pu-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel"></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="pu-company">Company</label><input id="pu-company" name="company" autocomplete="organization"></div>
+              <div class="field"><label for="pu-town">Pickup town</label><input id="pu-town" name="town" list="places" required autocomplete="off"></div>
+            </div>
+            <div class="field"><label for="pu-addr">Pickup address</label><input id="pu-addr" name="address" autocomplete="street-address"></div>
+            <div class="row2">
+              <div class="field"><label for="pu-date">Pickup date</label><input id="pu-date" name="date" type="date" required></div>
+              <fieldset class="field slotset"><legend>Time slot</legend>
+                <div class="slots">
+                  <input type="radio" name="slot" id="pu-s1" value="9 am to 12 noon" checked><label for="pu-s1">9–12</label>
+                  <input type="radio" name="slot" id="pu-s2" value="12 noon to 4 pm"><label for="pu-s2">12–4</label>
+                  <input type="radio" name="slot" id="pu-s3" value="4 pm to 7 pm"><label for="pu-s3">4–7</label>
+                </div></fieldset>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="pu-to">Deliver to (town)</label><input id="pu-to" name="to" list="places" required autocomplete="off"></div>
+              <div class="field"><label for="pu-consignee">Consignee</label><input id="pu-consignee" name="consignee"></div>
+            </div>
+            <div class="row3">
+              <div class="field"><label for="pu-goods">Goods</label><input id="pu-goods" name="goods" placeholder="e.g. paint in pails"></div>
+              <div class="field"><label for="pu-pkgs">Packages</label><input id="pu-pkgs" name="packages" type="number" min="1" inputmode="numeric"></div>
+              <div class="field"><label for="pu-kg">Weight (kg)</label><input id="pu-kg" name="weight" type="number" min="1" inputmode="numeric"></div>
+            </div>
+            <div class="field check"><input id="pu-haz" name="hazardous" type="checkbox"><label for="pu-haz">Hazardous goods (keep the MSDS ready)</label></div>
+            <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="send_btn">Send request</button><button class="btn btn-ghost-dark" type="button" id="pu-wa" data-i18n="send_wa">Send on WhatsApp</button></div>
+            <p class="form-status" id="pu-status" role="status"></p>
+          </form>
+          <div class="form-card">
+            <h3>Where we pick up</h3>
+            <ul class="ticks" id="pu-areas"></ul>
+            <div class="pu-bookby" id="pu-bookby"></div>
+            <p class="muted">Elsewhere? Drop the goods at the nearest <a href="branches.html">branch</a>.</p>
+          </div>
+        </div>
+        <p class="tool-foot"><span class="sample">Pickup areas</span> Send request goes straight to our team and gives you a reference number. Or send it on WhatsApp.</p>
+      </div>
+
+      <!-- Contract rate -->
+      <div class="tabpanel" role="tabpanel" id="rate" hidden>
+        <div class="tool-2col">
+          <form class="form form-card" id="cr-form" novalidate>
+            <h3 data-i18n="rate_title">Contract rate</h3>
+            <p class="muted">For regular shipments. Tell us your lanes and volumes and our team will call you with a rate.</p>
+            <div class="row2">
+              <div class="field"><label for="cr-company">Company</label><input id="cr-company" name="company" required autocomplete="organization"></div>
+              <div class="field"><label for="cr-name">Your name</label><input id="cr-name" name="name" required autocomplete="name"></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="cr-phone">Mobile</label><input id="cr-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel"></div>
+              <div class="field"><label for="cr-email">Email</label><input id="cr-email" name="email" type="email" autocomplete="email"></div>
+            </div>
+            <div class="field"><label>Lanes</label>
+              <div class="lanes" id="cr-lanes"></div>
+              <button type="button" class="linklike" id="cr-add">+ Add a lane</button>
+            </div>
+            <div class="row3">
+              <div class="field"><label for="cr-vol">Shipments a month</label><input id="cr-vol" name="volume" type="number" min="1" inputmode="numeric"></div>
+              <div class="field"><label for="cr-ton">Tonnes a month</label><input id="cr-ton" name="tonnes" type="number" min="0" step="0.5" inputmode="decimal"></div>
+              <div class="field"><label for="cr-mode">Mostly</label><select id="cr-mode" name="mode"><option>Part loads</option><option>Full trucks</option><option>Both</option></select></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="cr-goods">Cargo</label><input id="cr-goods" name="goods" placeholder="e.g. paints, solvents in drums"></div>
+              <div class="field check"><input id="cr-haz" name="hazardous" type="checkbox"><label for="cr-haz">Includes hazardous goods</label></div>
+            </div>
+            <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="send_btn">Send request</button><button class="btn btn-ghost-dark" type="button" id="cr-wa" data-i18n="send_wa">Send on WhatsApp</button></div>
+            <p class="form-status" id="cr-status" role="status"></p>
+          </form>
+          <div class="form-card">
+            <h3>What a contract gives you</h3>
+            <ul class="ticks"><li>Agreed rates by lane, so every LR is billed the same way</li><li>Fixed dispatch days for your dealers</li><li>A monthly report: shipments, on-time percentage, exceptions</li><li>One contact at RRPL for bookings and problems</li></ul>
+            <p class="muted">We don't publish rates: they depend on lane, volume and cargo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3D load planner ============ -->
+<section class="section section-alt tool-section" id="planner" aria-labelledby="planner-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow eyebrow-dark">Pick the right truck</p><h2 id="planner-h" data-i18n="planner_title">3D load planner</h2></div>
+      <p class="section-note">Add what you are sending. We pack it in our truck, front to back, heaviest at the bottom, and show the smallest truck that takes it all.</p>
+    </div>
+    <div class="planner" id="pl">
+      <div class="pl-side">
+        <div class="field"><label for="pl-truck">Truck</label><select id="pl-truck"></select></div>
+        <button class="btn btn-ghost-dark btn-sm btn-block" type="button" id="pl-smallest">Find the smallest truck that fits</button>
+        <h3 class="pl-h">Your load</h3>
+        <div class="pl-items" id="pl-items"></div>
+        <div class="pl-add">
+          <label class="sr-only" for="pl-preset">Add a package</label>
+          <select id="pl-preset"></select>
+          <button class="btn btn-ink btn-sm" type="button" id="pl-add">Add</button>
+        </div>
+        <div class="pl-stats" id="pl-stats" aria-live="polite"></div>
+      </div>
+      <div class="pl-view">
+        <canvas id="pl-canvas" aria-label="3D view of the truck and load. Drag to turn it." role="img"></canvas>
+        <div class="pl-toolbar">
+          <button class="btn btn-primary btn-sm" type="button" id="pl-play" data-i18n="play_btn">Play loading</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="pl-body" aria-pressed="false">Close the body</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-view="side">Side</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-view="rear">Rear</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-view="top">Top</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-view="iso">3D</button>
+        </div>
+        <p class="pl-hint">Drag to turn · scroll or pinch to zoom</p>
+      </div>
+    </div>
+    <p class="tool-foot"><span class="sample">Typical body sizes for each vehicle type; RRPL to confirm</span> The loading supervisor has the final say.</p>
+  </div>
+</section>
+
+<!-- ============ Grow ============ -->
+<section class="section section-alt tool-section" id="grow" aria-labelledby="grow-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow eyebrow-dark">Plan your market</p><h2 id="grow-h" data-i18n="grow_title">Grow</h2></div>
+      <p class="section-note">See where we can reach your dealers, and what is happening on the road.</p>
+    </div>
+    <div class="tabset" data-tabset>
+      <div class="tabbar" role="tablist" aria-label="Grow">
+        <button role="tab" type="button" data-tab="dealers" data-i18n="dealer_title">Dealer map</button>
+        <button role="tab" type="button" data-tab="alerts" data-i18n="alerts_title">Route and monsoon alerts</button>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="dealers">
+        <div class="dealer">
+          <form class="form form-card" id="dm-form" novalidate>
+            <h3 data-i18n="dealer_title">Dealer map</h3>
+            <div class="field"><label for="dm-towns">Your dealer towns, one per line or separated by commas</label>
+              <textarea id="dm-towns" rows="7">Verna
+Margao
+Kudal
+Kasal
+Ratnagiri
+Vapi
+Rajkot
+Belagavi
+Pune</textarea></div>
+            <div class="field"><label for="dm-from">Shipping from</label><select id="dm-from"></select></div>
+            <div class="form-actions"><button class="btn btn-ink" type="submit">Show on map</button></div>
+            <p class="legend-row"><span class="dot dot-ok"></span>Covered by RRPL <span class="dot dot-partner"></span>Through a partner <span class="dot dot-branch"></span>RRPL branch</p>
+          </form>
+          <div class="dm-map-wrap"><svg class="dm-map" id="dm-map" role="img" aria-label="Map of dealer towns along the west coast"></svg></div>
+          <div class="table-wrap dm-table-wrap"><table class="table table-sm" id="dm-table"></table></div>
+        </div>
+        <p class="tool-foot"><span class="sample">Coverage and days</span> Schematic map. Partner deliveries are arranged by RRPL with a local carrier.</p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="alerts" hidden>
+        <div class="alerts-head">
+          <div class="chip-row" id="al-filter" aria-label="Filter alerts">
+            <button type="button" class="chip is-on" data-kind="all">All</button><button type="button" class="chip" data-kind="route">Route</button>
+            <button type="button" class="chip" data-kind="monsoon">Monsoon</button><button type="button" class="chip" data-kind="holiday">Holiday</button>
+          </div>
+          <a class="btn btn-ghost-dark btn-sm wa-link" href="#" data-wa="Please send me RRPL route and monsoon alerts on WhatsApp.">Get alerts on WhatsApp</a>
+        </div>
+        <ul class="news" id="al-list" data-feed="alerts"></ul>
+        <p class="tool-foot"><span class="sample">Not live conditions</span> Once the platform is connected, staff post real alerts and they appear here and on the home page.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<datalist id="places"></datalist>

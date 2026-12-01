@@ -1,0 +1,44 @@
+<svg class="corridor" viewBox="0 0 360 530" role="img" aria-labelledby="corridor-title" xmlns="http://www.w3.org/2000/svg">
+<title id="corridor-title">RRPL corridor from Ahmedabad in Gujarat through Mumbai and the Konkan coast to Margao in Goa</title>
+<rect x="0" y="20" width="360" height="166" class="band band-0"/>
+<text x="14" y="103.0" class="band-label" transform="rotate(-90 14 103.0)" text-anchor="middle">GUJARAT</text>
+<rect x="0" y="196" width="360" height="110" class="band band-1"/>
+<text x="14" y="251.0" class="band-label" transform="rotate(-90 14 251.0)" text-anchor="middle">MUMBAI</text>
+<rect x="0" y="322" width="360" height="96" class="band band-0"/>
+<text x="14" y="370.0" class="band-label" transform="rotate(-90 14 370.0)" text-anchor="middle">KONKAN</text>
+<rect x="0" y="422" width="360" height="98" class="band band-1"/>
+<text x="14" y="471.0" class="band-label" transform="rotate(-90 14 471.0)" text-anchor="middle">GOA</text>
+<path id="road" d="M117.7,16 L120.0,20 L122.3,24 L124.7,28 L127.0,32 L129.3,36 L131.6,40 L133.8,44 L136.0,48 L138.2,52 L140.3,56 L142.4,60 L144.4,64 L146.3,68 L148.2,72 L150.0,76 L151.7,80 L153.3,84 L154.9,88 L156.3,92 L157.7,96 L158.9,100 L160.1,104 L161.1,108 L162.1,112 L162.9,116 L163.7,120 L164.3,124 L164.8,128 L165.2,132 L165.5,136 L165.7,140 L165.7,144 L165.7,148 L165.5,152 L165.3,156 L164.9,160 L164.5,164 L163.9,168 L163.2,172 L162.5,176 L161.7,180 L160.8,184 L159.8,188 L158.7,192 L157.6,196 L156.4,200 L155.1,204 L153.8,208 L152.4,212 L151.0,216 L149.5,220 L148.1,224 L146.6,228 L145.0,232 L143.5,236 L142.0,240 L140.4,244 L138.9,248 L137.4,252 L135.9,256 L134.4,260 L132.9,264 L131.5,268 L130.2,272 L128.8,276 L127.6,280 L126.4,284 L125.2,288 L124.2,292 L123.2,296 L122.3,300 L121.4,304 L120.7,308 L120.1,312 L119.5,316 L119.0,320 L118.7,324 L118.4,328 L118.3,332 L118.3,336 L118.3,340 L118.5,344 L118.8,348 L119.2,352 L119.7,356 L120.4,360 L121.1,364 L121.9,368 L122.9,372 L123.9,376 L125.1,380 L126.4,384 L127.7,388 L129.2,392 L130.7,396 L132.4,400 L134.1,404 L135.9,408 L137.7,412 L139.7,416 L141.7,420 L143.7,424 L145.9,428 L148.0,432 L150.3,436 L152.5,440 L154.8,444 L157.1,448 L159.4,452 L161.7,456 L164.1,460 L166.4,464 L168.8,468 L171.1,472 L173.4,476 L175.7,480 L177.9,484 L180.1,488 L182.3,492 L184.4,496 L186.5,500 L188.5,504 L190.4,508 L192.3,512 L194.0,516 L195.8,520" class="road-base"/>
+<path d="M117.7,16 L120.0,20 L122.3,24 L124.7,28 L127.0,32 L129.3,36 L131.6,40 L133.8,44 L136.0,48 L138.2,52 L140.3,56 L142.4,60 L144.4,64 L146.3,68 L148.2,72 L150.0,76 L151.7,80 L153.3,84 L154.9,88 L156.3,92 L157.7,96 L158.9,100 L160.1,104 L161.1,108 L162.1,112 L162.9,116 L163.7,120 L164.3,124 L164.8,128 L165.2,132 L165.5,136 L165.7,140 L165.7,144 L165.7,148 L165.5,152 L165.3,156 L164.9,160 L164.5,164 L163.9,168 L163.2,172 L162.5,176 L161.7,180 L160.8,184 L159.8,188 L158.7,192 L157.6,196 L156.4,200 L155.1,204 L153.8,208 L152.4,212 L151.0,216 L149.5,220 L148.1,224 L146.6,228 L145.0,232 L143.5,236 L142.0,240 L140.4,244 L138.9,248 L137.4,252 L135.9,256 L134.4,260 L132.9,264 L131.5,268 L130.2,272 L128.8,276 L127.6,280 L126.4,284 L125.2,288 L124.2,292 L123.2,296 L122.3,300 L121.4,304 L120.7,308 L120.1,312 L119.5,316 L119.0,320 L118.7,324 L118.4,328 L118.3,332 L118.3,336 L118.3,340 L118.5,344 L118.8,348 L119.2,352 L119.7,356 L120.4,360 L121.1,364 L121.9,368 L122.9,372 L123.9,376 L125.1,380 L126.4,384 L127.7,388 L129.2,392 L130.7,396 L132.4,400 L134.1,404 L135.9,408 L137.7,412 L139.7,416 L141.7,420 L143.7,424 L145.9,428 L148.0,432 L150.3,436 L152.5,440 L154.8,444 L157.1,448 L159.4,452 L161.7,456 L164.1,460 L166.4,464 L168.8,468 L171.1,472 L173.4,476 L175.7,480 L177.9,484 L180.1,488 L182.3,492 L184.4,496 L186.5,500 L188.5,504 L190.4,508 L192.3,512 L194.0,516 L195.8,520" class="road-line"/>
+<circle cx="131.6" cy="40" r="4.5" class="node"/>
+<text x="145.6" y="44" class="node-label">Ahmedabad</text>
+<circle cx="158.9" cy="100" r="4.5" class="node"/>
+<text x="172.9" y="104" class="node-label">Ankleshwar</text>
+<circle cx="165.2" cy="132" r="4.5" class="node"/>
+<text x="179.2" y="136" class="node-label">Hazira</text>
+<circle cx="163.9" cy="168" r="4.5" class="node"/>
+<text x="177.9" y="172" class="node-label">Vapi</text>
+<circle cx="151.7" cy="214" r="4.5" class="node"/>
+<text x="165.7" y="218" class="node-label">Vasai</text>
+<circle cx="142.7" cy="238" r="4.5" class="node"/>
+<text x="156.7" y="242" class="node-label">Bhiwandi</text>
+<circle cx="132.9" cy="264" r="7" class="node hq"/>
+<text x="146.9" y="268" class="node-label hq">Mumbai HQ</text>
+<circle cx="124.7" cy="290" r="4.5" class="node"/>
+<text x="138.7" y="294" class="node-label">Vashi</text>
+<circle cx="118.7" cy="346" r="4.5" class="node"/>
+<text x="132.7" y="350" class="node-label">Kankavli</text>
+<circle cx="123.4" cy="374" r="4.5" class="node"/>
+<text x="137.4" y="378" class="node-label">Kudal</text>
+<circle cx="133.2" cy="402" r="4.5" class="node"/>
+<text x="147.2" y="406" class="node-label">Sawantwadi</text>
+<circle cx="150.3" cy="436" r="4.5" class="node"/>
+<text x="164.3" y="440" class="node-label">Mapusa</text>
+<circle cx="162.9" cy="458" r="4.5" class="node"/>
+<text x="176.9" y="462" class="node-label">Panjim</text>
+<circle cx="175.7" cy="480" r="4.5" class="node"/>
+<text x="189.7" y="484" class="node-label">Verna</text>
+<circle cx="187.5" cy="502" r="4.5" class="node"/>
+<text x="201.5" y="506" class="node-label">Margao</text>
+<circle r="6" class="truck"><animateMotion dur="14s" repeatCount="indefinite" rotate="auto"><mpath href="#road"/></animateMotion></circle>
+</svg>

@@ -1,0 +1,27 @@
+<form class="form" id="report-form" novalidate>
+  <div class="row2">
+    <div class="field"><label for="r-lr">LR number</label><input id="r-lr" name="lrNumber" required maxlength="15" autocomplete="off" inputmode="numeric"></div>
+    <div class="field"><label for="r-issue">What went wrong?</label>
+      <select id="r-issue" name="issue" required>
+        <option value="">Choose one</option>
+        <option value="damaged">Goods damaged</option>
+        <option value="short">Shortage: packages missing</option>
+        <option value="delay">Delivery late</option>
+        <option value="wrong">Delivered to the wrong place</option>
+        <option value="billing">Billing or freight charges</option>
+        <option value="other">Something else</option>
+      </select></div>
+  </div>
+  <div class="field"><label for="r-desc">Tell us what happened</label><textarea id="r-desc" name="description" rows="4" required placeholder="e.g. 2 of 24 pails dented, one leaking. Noted on the delivery receipt."></textarea></div>
+  <div class="row2">
+    <div class="field"><label for="r-name">Your name</label><input id="r-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="r-phone">Mobile</label><input id="r-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+  </div>
+  <div class="field"><label for="r-email">Email (optional)</label><input id="r-email" name="email" type="email" autocomplete="email"></div>
+  <div class="hp" aria-hidden="true"><label for="r-website">Leave empty</label><input id="r-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="form-actions">
+    <button class="btn btn-primary" type="submit" data-i18n="send_btn">Send request</button>
+    <button class="btn btn-ghost-dark" type="button" id="r-wa" data-i18n="send_wa">Send on WhatsApp</button>
+  </div>
+  <p class="form-status" id="r-status" role="status"></p>
+</form>

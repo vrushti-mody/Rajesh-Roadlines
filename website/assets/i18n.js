@@ -1,9 +1,17 @@
 /* Headings, navigation and buttons in five languages.
- * Body text stays in English. Have a native speaker check each language before launch.
+ * Body text stays in English. Navigation, page titles, tool names and buttons are translated. Have a native speaker check each language before launch.
  */
 window.RRPL_I18N = {
   en: {
     _name: "English",
+    nav_home: "Home", nav_tools: "Tools", nav_branches: "Branches", nav_more: "More", nav_faqs: "FAQs", nav_certs: "Certifications", nav_careers: "Careers", nav_report: "Report a problem", nav_menu: "Menu",
+    cta_whatsapp: "WhatsApp", send_wa: "Send on WhatsApp", ask_rrpl: "Ask RRPL", check_btn: "Check", plan_btn: "Plan load", play_btn: "Play loading",
+    desk_deliver: "Deliver here?", desk_plan: "Plan load", desk_rate: "Rate", desk_track: "Track",
+    about_h1: "About Rajesh Roadlines", services_h1: "What we move, and how", contact_h1: "Contact us", faqs_h1: "Frequently asked questions", tools_h1: "Shipper tools",
+    branches_h1: "Branch directory", certs_h1: "Certifications and testimonials", careers_h1: "Careers at RRPL", report_h1: "Report a problem",
+    bookby_title: "Book-by countdown", eway_title: "E-way bill and documents", haz_title: "Hazardous pre-check", pickup_title: "Pickup request", rate_title: "Contract rate",
+    planner_title: "3D load planner", account_title: "Your shipments", book_again: "Book again", monthly_report: "Monthly report", grow_title: "Grow",
+    dealer_title: "Dealer map", alerts_title: "Route and monsoon alerts", facts_title: "Company facts", testi_title: "What customers say", roles_title: "Open roles", apply_title: "Apply", lang_label: "Language",
     nav_about: "About", nav_news: "News", news_title: "News and updates",
     nav_services: "Services", nav_network: "Network", nav_fleet: "Fleet", nav_track: "Track LR", nav_contact: "Contact",
     cta_quote: "Get a quote", cta_call: "Call", cta_track: "Track a shipment",
@@ -21,6 +29,14 @@ window.RRPL_I18N = {
   },
   mr: {
     _name: "मराठी",
+    nav_home: "मुख्यपृष्ठ", nav_tools: "साधने", nav_branches: "शाखा", nav_more: "अधिक", nav_faqs: "प्रश्नोत्तरे", nav_certs: "प्रमाणपत्रे", nav_careers: "नोकरी", nav_report: "तक्रार नोंदवा", nav_menu: "मेनू",
+    cta_whatsapp: "व्हॉट्सॲप", send_wa: "व्हॉट्सॲपवर पाठवा", ask_rrpl: "RRPL ला विचारा", check_btn: "तपासा", plan_btn: "लोड नियोजन", play_btn: "लोडिंग पाहा",
+    desk_deliver: "इथे डिलिव्हरी?", desk_plan: "लोड नियोजन", desk_rate: "दर", desk_track: "ट्रॅक",
+    about_h1: "राजेश रोडलाइन्सविषयी", services_h1: "आम्ही काय आणि कसे वाहतो", contact_h1: "संपर्क करा", faqs_h1: "नेहमी विचारले जाणारे प्रश्न", tools_h1: "शिपर साधने",
+    branches_h1: "शाखा यादी", certs_h1: "प्रमाणपत्रे आणि ग्राहकांचे अभिप्राय", careers_h1: "RRPL मध्ये नोकरी", report_h1: "तक्रार नोंदवा",
+    bookby_title: "बुकिंगची अंतिम वेळ", eway_title: "ई-वे बिल आणि कागदपत्रे", haz_title: "धोकादायक माल पूर्वतपासणी", pickup_title: "पिकअप विनंती", rate_title: "करार दर",
+    planner_title: "3D लोड नियोजक", account_title: "तुमची शिपमेंट्स", book_again: "पुन्हा बुक करा", monthly_report: "मासिक अहवाल", grow_title: "व्यवसाय वाढवा",
+    dealer_title: "डीलर नकाशा", alerts_title: "मार्ग आणि पावसाळी सूचना", facts_title: "कंपनीची माहिती", testi_title: "ग्राहक काय म्हणतात", roles_title: "उपलब्ध जागा", apply_title: "अर्ज करा", lang_label: "भाषा",
     nav_about: "आमच्याविषयी", nav_news: "बातम्या", news_title: "बातम्या आणि अपडेट्स",
     nav_services: "सेवा", nav_network: "नेटवर्क", nav_fleet: "वाहनताफा", nav_track: "एलआर ट्रॅक", nav_contact: "संपर्क",
     cta_quote: "दरपत्रक मागवा", cta_call: "कॉल करा", cta_track: "माल ट्रॅक करा",
@@ -38,6 +54,14 @@ window.RRPL_I18N = {
   },
   gu: {
     _name: "ગુજરાતી",
+    nav_home: "હોમ", nav_tools: "સાધનો", nav_branches: "શાખાઓ", nav_more: "વધુ", nav_faqs: "પ્રશ્નો", nav_certs: "પ્રમાણપત્રો", nav_careers: "નોકરીઓ", nav_report: "ફરિયાદ નોંધાવો", nav_menu: "મેનુ",
+    cta_whatsapp: "વોટ્સએપ", send_wa: "વોટ્સએપ પર મોકલો", ask_rrpl: "RRPL ને પૂછો", check_btn: "તપાસો", plan_btn: "લોડ પ્લાન કરો", play_btn: "લોડિંગ જુઓ",
+    desk_deliver: "અહીં ડિલિવરી?", desk_plan: "લોડ પ્લાન", desk_rate: "ભાવ", desk_track: "ટ્રેક",
+    about_h1: "રાજેશ રોડલાઇન્સ વિશે", services_h1: "અમે શું અને કેવી રીતે મોકલીએ છીએ", contact_h1: "અમારો સંપર્ક કરો", faqs_h1: "વારંવાર પૂછાતા પ્રશ્નો", tools_h1: "શિપર સાધનો",
+    branches_h1: "શાખા યાદી", certs_h1: "પ્રમાણપત્રો અને ગ્રાહકોના અભિપ્રાય", careers_h1: "RRPL માં નોકરી", report_h1: "ફરિયાદ નોંધાવો",
+    bookby_title: "બુકિંગનો છેલ્લો સમય", eway_title: "ઇ-વે બિલ અને દસ્તાવેજો", haz_title: "જોખમી માલની પૂર્વ તપાસ", pickup_title: "પિકઅપ વિનંતી", rate_title: "કરાર ભાવ",
+    planner_title: "3D લોડ પ્લાનર", account_title: "તમારા શિપમેન્ટ", book_again: "ફરી બુક કરો", monthly_report: "માસિક અહેવાલ", grow_title: "વ્યવસાય વધારો",
+    dealer_title: "ડીલર નકશો", alerts_title: "માર્ગ અને ચોમાસાની સૂચનાઓ", facts_title: "કંપનીની માહિતી", testi_title: "ગ્રાહકો શું કહે છે", roles_title: "ખાલી જગ્યાઓ", apply_title: "અરજી કરો", lang_label: "ભાષા",
     nav_about: "અમારા વિશે", nav_news: "સમાચાર", news_title: "સમાચાર અને અપડેટ્સ",
     nav_services: "સેવાઓ", nav_network: "નેટવર્ક", nav_fleet: "વાહનો", nav_track: "એલઆર ટ્રેક", nav_contact: "સંપર્ક",
     cta_quote: "ભાવ મંગાવો", cta_call: "કૉલ કરો", cta_track: "માલ ટ્રેક કરો",
@@ -55,6 +79,14 @@ window.RRPL_I18N = {
   },
   hi: {
     _name: "हिन्दी",
+    nav_home: "होम", nav_tools: "टूल्स", nav_branches: "शाखाएँ", nav_more: "और", nav_faqs: "सवाल-जवाब", nav_certs: "प्रमाणपत्र", nav_careers: "नौकरियाँ", nav_report: "शिकायत दर्ज करें", nav_menu: "मेनू",
+    cta_whatsapp: "व्हाट्सऐप", send_wa: "व्हाट्सऐप पर भेजें", ask_rrpl: "RRPL से पूछें", check_btn: "जाँचें", plan_btn: "लोड प्लान करें", play_btn: "लोडिंग देखें",
+    desk_deliver: "यहाँ डिलीवरी?", desk_plan: "लोड प्लान", desk_rate: "भाव", desk_track: "ट्रैक",
+    about_h1: "राजेश रोडलाइन्स के बारे में", services_h1: "हम क्या और कैसे पहुँचाते हैं", contact_h1: "हमसे संपर्क करें", faqs_h1: "अक्सर पूछे जाने वाले सवाल", tools_h1: "शिपर टूल्स",
+    branches_h1: "शाखा सूची", certs_h1: "प्रमाणपत्र और ग्राहकों की राय", careers_h1: "RRPL में नौकरी", report_h1: "शिकायत दर्ज करें",
+    bookby_title: "बुकिंग की आखिरी घड़ी", eway_title: "ई-वे बिल और दस्तावेज़", haz_title: "खतरनाक माल की पूर्व-जाँच", pickup_title: "पिकअप अनुरोध", rate_title: "अनुबंध भाव",
+    planner_title: "3D लोड प्लानर", account_title: "आपकी शिपमेंट", book_again: "फिर से बुक करें", monthly_report: "मासिक रिपोर्ट", grow_title: "कारोबार बढ़ाएँ",
+    dealer_title: "डीलर नक्शा", alerts_title: "मार्ग और मानसून सूचनाएँ", facts_title: "कंपनी की जानकारी", testi_title: "ग्राहक क्या कहते हैं", roles_title: "खाली पद", apply_title: "आवेदन करें", lang_label: "भाषा",
     nav_about: "हमारे बारे में", nav_news: "समाचार", news_title: "समाचार और अपडेट",
     nav_services: "सेवाएँ", nav_network: "नेटवर्क", nav_fleet: "वाहन बेड़ा", nav_track: "एलआर ट्रैक", nav_contact: "संपर्क",
     cta_quote: "भाव मँगाएँ", cta_call: "कॉल करें", cta_track: "माल ट्रैक करें",
@@ -72,6 +104,14 @@ window.RRPL_I18N = {
   },
   kok: {
     _name: "कोंकणी",
+    nav_home: "मुखेल पान", nav_tools: "साधनां", nav_branches: "शाखा", nav_more: "आनीक", nav_faqs: "प्रस्न", nav_certs: "प्रमाणपत्रां", nav_careers: "नोकऱ्यो", nav_report: "तक्रार दिवची", nav_menu: "मेनू",
+    cta_whatsapp: "व्हॉट्सॲप", send_wa: "व्हॉट्सॲपार धाडात", ask_rrpl: "RRPL क विचारात", check_btn: "तपासात", plan_btn: "लोड येवजात", play_btn: "लोडिंग पळयात",
+    desk_deliver: "हांगा डिलिव्हरी?", desk_plan: "लोड येवजण", desk_rate: "दर", desk_track: "ट्रॅक",
+    about_h1: "राजेश रोडलायन्स विशीं", services_h1: "आमी कितें आनी कशें व्हरतात", contact_h1: "आमकां संपर्क करात", faqs_h1: "सदांच विचारपी प्रस्न", tools_h1: "शिपर साधनां",
+    branches_h1: "शाखांची वळेरी", certs_h1: "प्रमाणपत्रां आनी गिरायकांचे अभिप्राय", careers_h1: "RRPL त नोकरी", report_h1: "तक्रार दिवची",
+    bookby_title: "बुकिंगाची निमाणी वेळ", eway_title: "ई-वे बिल आनी कागदपत्रां", haz_title: "धोकादायक मालाची आदीं तपासणी", pickup_title: "पिकअप विनंती", rate_title: "करार दर",
+    planner_title: "3D लोड येवजणकार", account_title: "तुमचीं शिपमेंट्स", book_again: "परत बुक करात", monthly_report: "म्हयन्याचो अहवाल", grow_title: "वेवसाय वाडयात",
+    dealer_title: "डीलर नकासो", alerts_title: "मार्ग आनी पावसाळी सुचोवण्यो", facts_title: "कंपनेची म्हायती", testi_title: "गिरायक कितें म्हण्टात", roles_title: "खाली जागो", apply_title: "अर्ज करात", lang_label: "भास",
     nav_about: "आमचे विशीं", nav_news: "खबरो", news_title: "खबरो आनी अपडेट्स",
     nav_services: "सेवा", nav_network: "नेटवर्क", nav_fleet: "गाड्यो", nav_track: "एलआर ट्रॅक", nav_contact: "संपर्क",
     cta_quote: "दर मागात", cta_call: "फोन करात", cta_track: "माल ट्रॅक करात",
