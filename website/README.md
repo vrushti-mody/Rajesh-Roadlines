@@ -1,95 +1,84 @@
-# RRPL one-page website
+# RRPL website
 
-A fast, static one-page site for Rajesh Roadlines Pvt. Ltd. It replaces the current WordPress, Elementor and Transida site at rajeshrpl.in.
-It has no build step, no database and no plugins. You can upload it to any web host.
+The public site for rajeshrpl.in: 11 static pages with the shipper tools built in. No database or plugins, and no build step on the server. You can upload it to any web host.
+
+## Pages
+
+| Page | File | What's on it |
+|---|---|---|
+| Home | `index.html` | Hero desk (Deliver here? / Plan load / Rate / Track), figures, services, tools, network, safety, awards, news and alerts |
+| About Us | `about.html` | Story, **company fact sheet** (legal name, 1969 start and 1988 incorporation, CIN, offices, figures), vision, leadership, man–machine–terrain, fleet and team galleries |
+| Services | `services.html` | Seven detailed service sections (hazardous, FTL, part load/parcel, distribution, warehousing/C&F, forwarding, EXIM/ISO tanks) with who, cargo, coverage, process and safety |
+| Tracking | `tracking.html` | LR lookup with a 6-step timeline and WhatsApp alerts. LRs are entered by staff in the admin (Shipments → LR tracking) |
+| Tools | `tools.html` | Shipper tools, 3D load planner, Grow (dealer map and alerts) |
+| Branch Directory | `branches.html` | Deliver-here check, all 32 locations with search and region tabs, maps. Reworked from the old network section |
+| FAQs | `faqs.html` | 18 answers with search; published as FAQPage structured data |
+| Certifications and Testimonials | `certifications.html` | Certificate slots, awards, customer letters, named testimonials once approved |
+| Careers | `careers.html` | Why RRPL, roles, an application that goes to WhatsApp or email |
+| Contact Us | `contact.html` | Quote and pickup form, offices, hours |
+| Report a Problem | `report-a-problem.html` | LR, issue, description (text only) |
+
+Every tool can be deep-linked, for example `tools.html#eway`, `#hazmat`, `#pickup`, `#rate`, `#planner`, `#dealers` or `#alerts`.
+
+## Features
+
+| Feature | Where | Sample data still to confirm |
+|---|---|---|
+| Language switch (EN, मराठी, ગુજરાતી, हिन्दी, कोंकणी) | Top bar on every page | Navigation, headings and buttons only; a native speaker must check `i18n.js` |
+| Book-by countdown | Tools → Shipper tools | Cut-offs and transit days: entered in the admin (empty until then) |
+| E-way bill and document check | Tools → Shipper tools | Limits entered in the admin after RRPL's CA confirms them (empty until then) |
+| Hazardous pre-check (UN number) and MSDS checklist | Tools → Shipper tools | Product list and refused classes entered by the hazmat desk in the admin (empty until then) |
+| Pickup request with time slot, contract rate | Tools → Shipper tools | Pickup areas. Saved to the admin Inbox with a reference number, or sent on WhatsApp |
+| 3D load planner | Tools | Truck sizes entered in the admin (empty until then). Drag to turn, Play loading, closed body shows the RRPL logo |
+| Dealer map | Tools → Grow | Coverage and days; paste towns to see RRPL-covered (green) and partner (red) |
+| Route and monsoon alerts, news feed | Tools → Grow, Home | Posted by staff in the admin (live, no Publish needed) |
+| Ask RRPL chatbot | Every page, bottom right | Answers from the admin's questions and answers plus the site's data; unanswered questions show up in the admin |
+
+While `showSampleNotes` is `true` in `assets/config.js`, a small yellow **Sample** tag marks every figure, list or rule that still needs RRPL's confirmation. Set it to `false` for launch.
+
+## Admin and database
+
+Staff edit the chatbot's questions and answers, alerts and all the site information at **/admin**, backed by MongoDB on Netlify. Setup and how it works: [`../ADMIN-AND-DATABASE.md`](../ADMIN-AND-DATABASE.md). The files below are the defaults the admin starts from.
+
+## Editing content
 
 ```
 website/
-  index.html          the page
-  robots.txt, sitemap.xml
+  *.html                generated pages: do not edit by hand
   assets/
-    styles.css        design (colours and fonts are at the top in :root)
-    app.js            behaviour: language, branch search, tracking, quote form
-    data.js           branches, services, fleet, leadership  <- edit content here
-    i18n.js           headings and buttons in EN, Marathi, Gujarati, Hindi, Konkani
-    config.js         tracking, form and WhatsApp settings  <- edit settings here
-    brand/            RRPL logo, favicon (from the old site)
-    photos/           hero slider, About and Driver/Fleet/Route photos
-    leaders/          portraits of N.D., Chandresh and Jigar Somaiya
-    awards/           certificates, award photos and customer letters
-    fleet/            44 fleet photos (full size + -sm thumbnails)
-    team/             21 "Backbone of RRPL" photos
-    icons/            the six service icons from the old site
-    network/          Gujarat, Maharashtra and Goa maps
-    RRPL-company-profile.pdf
+    data.js             company facts, fact sheet, branches, services, FAQs, careers, awards  <- edit content here
+    tools-data.js       lanes and cut-offs, trucks, packages, hazmat list, e-way limits, towns, alerts
+    config.js           tracking, forms, WhatsApp, chatbot and sample tags  <- edit settings here
+    i18n.js             translations
+    styles.css          design (colours and fonts at the top in :root)
+    js/core.js          language, navigation, galleries, tabs
+    js/logic.js         business rules: e-way, book-by, hazmat, packing, coverage
+    js/widgets.js       tracking, forms, every tool except the planner
+    js/planner.js       3D load planner
+    js/chat.js          Ask RRPL
+site-src/               (one level up) page templates and the generator
 ```
+
+After editing `data.js`, `tools-data.js` or anything in `site-src/`, rebuild the pages:
+
+```bash
+python3 site-src/build.py
+```
+
+It needs Python 3 and Node (Node only reads the data files). The generator puts company facts, services, FAQs and branches into the page text, so search engines and AI assistants can read them without running JavaScript. It also writes the structured data (Organization, Service, FAQPage) and `sitemap.xml`.
 
 ## Deploy
 
-Pick one option:
-
-- **Current host (cPanel or FTP).** Back up the WordPress site first. Then upload the contents of `website/` to `public_html/`.
-- **Cloudflare Pages or Netlify.** Drag the `website/` folder in, then point `rajeshrpl.in` at the new site.
-
-The links people already use, `/tracking/`, `/request-a-quote/` and `/pan-india-network/`, should keep working. Add redirects to `/#track`, `/#quote` and `/#network`. Example for Netlify or Cloudflare Pages (`_redirects` file):
-
-```
-/tracking/            /#track     301
-/request-a-quote/     /#quote     301
-/pan-india-network/   /#network   301
-/contact/             /#contact   301
-/about-company/       /#about     301
-/our-team/            /#about     301
-/fleets/              /#fleet     301
-```
-
-**Careful:** while `trackingEndpoint` is null, the Track button opens the **old** tracking page. Before you take WordPress down, either keep the old tracking page running on a subdomain, or switch on the platform's `/api/track`.
-
-## Content carried over from the old site
-
-Everything on the old homepage, About, Our Team, Fleets, Infrastructure & Networks, Contact and News pages is here: logo, hero slider ("Best Partner of Choice"), About text with Vision, Mission and Value, the 50+ years figure, counters, six services with their icons, expertise, Man/Machine/Terrain lists with photos, features, HSSEQ, fleet makes and the garage note, a fleet gallery by type, network maps and hub counts, all branch addresses, phones and emails, leadership portraits and quotes, all awards, the two customer letters (BASF India and a recommendation letter), the "Backbone of RRPL" team gallery, news, registered, corporate and Goa area offices, office hours, and the company profile PDF.
-
-Left out on purpose: the newsletter box (it was not connected to anything) and the Contact page's "established in 1988" text (a template error; everything else says 1969). The old site's raw downloads are in `_old-site/` and `_work/`. Don't upload those folders.
-
-## Fixes compared with the current site
-
-| Current site | New site |
-|---|---|
-| Counters often render as "0" because they animate in with script | Counters show their figures straight away, with no animation (100+ GPS vehicles, 60+ employees, 20,000+ clients, 33,000+ sq. ft.) |
-| Homepage says 35 hubs in one place and "30 branches across India" in another, against 32 listed locations | One source, `data.js`, drives every count; confirm which figure RRPL wants to state |
-| Broken phone link `tel:http://022-62284444` | Every number is a working tel: link with +91 |
-| "Addresss" typo, a quote form with only 6 fields and no confirmation | Quote and pickup form with validation and a clear confirmation |
-| Facebook and LinkedIn links point to the bare facebook.com and linkedin.com | Removed until real profile URLs exist |
-| Theme icon loaded from a third-party demo server | No third-party assets except Google Fonts |
-| Heavy Elementor and WordPress page weight | About 75 KB of HTML, CSS and JS in total, uncompressed |
-| No structured data | Schema.org business data (`MovingCompany`), Open Graph tags, canonical URL, sitemap |
-| English only | Headings and buttons in 5 languages |
-| One news item with no year; news needs a developer | News reads from `data.js`, or from the platform's live feed (`updatesEndpoint`) that staff edit in the CMS |
-| Not tested on mobile or in dark mode | Responsive down to 360 px, dark mode, keyboard focus, reduced motion |
+- **Netlify or Cloudflare Pages.** `netlify.toml` already publishes `website/`. `_redirects` sends the old WordPress addresses to the new pages.
+- **cPanel or FTP.** Back up WordPress first, then upload the contents of `website/` (not `_work_old/`) to `public_html/`.
 
 ## Before launch
 
-1. **Logo.** The logo is the old site's PNG. If RRPL has a vector (SVG or AI) version, swap it into `assets/brand/` for sharper display.
-2. **Translations.** Have a native speaker check `i18n.js`, especially Konkani.
-3. **WhatsApp.** Set `whatsappNumber` in `config.js` to the business number.
-4. **Network.** Confirm the branch list in `data.js`. The old homepage claimed 8 Gujarat hubs, but only 6 are listed.
-5. **Profile PDF.** The profile is the 2021 version (5.5 MB). Consider an updated, lighter PDF.
-6. **Content to fill in (`data.js`).** These sections stay hidden until filled:
-   - `gallery`: copy fleet and team photos from the old site's `wp-content/uploads` into `assets/photos/`.
-   - `testimonials`: real customer quotes, used with their permission. The old site had only two images with no readable text.
-   - `social`: real Facebook and LinkedIn page URLs.
+1. **WhatsApp.** Set `whatsappNumber` in `config.js`. Until then WhatsApp buttons open WhatsApp with the message ready and the visitor picks the contact.
+2. **Fact sheet.** Confirm the incorporation date and add the CIN; confirm fleet, staff, warehouse and branch counts (About page). This settles the 1969/1988 and counter conflicts the AI-visibility audit found.
+3. **Tool data.** Operations to check cut-offs and transit days, truck sizes, pickup areas; the hazmat desk to check the product list.
+4. **Careers.** Replace the four example roles with real openings.
+5. **Certificates and testimonials.** Add current certificates and approved named quotes in `data.js`.
+6. **Translations.** Native-speaker check, especially Konkani.
+7. **Launch switch.** Set `showSampleNotes: false`, rebuild, deploy.
 
-   Also have Chandresh and Jigar Somaiya approve their quotes in `messages`, and add the year to the news item.
-7. **Domain email.** Requests go to info@rajeshrpl.in through the visitor's email app until `enquiryEndpoint` is set.
-
-## Connecting to the platform
-
-Once `../platform` is deployed (for example at `app.rajeshrpl.in`), set these in `config.js`:
-
-```js
-trackingEndpoint: "https://app.rajeshrpl.in/api/public/track",
-enquiryEndpoint:  "https://app.rajeshrpl.in/api/public/enquiries",
-updatesEndpoint:  "https://app.rajeshrpl.in/api/public/updates",
-```
-
-The page then shows LR status inline, saves requests straight to the CMS, and shows the news and route alerts staff post there. The platform must allow this origin through CORS; it already lists `https://rajeshrpl.in` in `ALLOWED_ORIGINS`.

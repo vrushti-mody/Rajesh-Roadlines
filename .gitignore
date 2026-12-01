@@ -14,3 +14,5 @@ platform/media/
 
 # OS
 .DS_Store
+website/_work_old/
+local-settings.env

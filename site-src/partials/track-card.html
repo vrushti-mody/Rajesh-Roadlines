@@ -1,0 +1,14 @@
+<div class="track-card track-card-page" data-track>
+  <form class="track-form" data-track-form novalidate>
+    <div class="field">
+      <label for="t-branch" data-i18n="track_branch">Branch code</label>
+      <input id="t-branch" name="branch" autocomplete="off" maxlength="10" placeholder="e.g. BHW">
+    </div>
+    <div class="field">
+      <label for="t-lr" data-i18n="track_lr">LR number</label>
+      <input id="t-lr" name="lr" autocomplete="off" inputmode="numeric" maxlength="15" required placeholder="e.g. 245831">
+    </div>
+    <button class="btn btn-ink" type="submit" data-i18n="track_btn">Track</button>
+  </form>
+  <div class="track-result" data-track-result aria-live="polite"></div>
+</div>

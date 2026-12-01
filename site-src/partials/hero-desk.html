@@ -1,0 +1,57 @@
+<div class="desk" id="desk">
+  <div class="desk-tabs" role="tablist" aria-label="Quick tools">
+    <button role="tab" type="button" id="dt-deliver" aria-controls="dp-deliver" aria-selected="true" data-i18n="desk_deliver">Deliver here?</button>
+    <button role="tab" type="button" id="dt-plan" aria-controls="dp-plan" aria-selected="false" tabindex="-1" data-i18n="desk_plan">Plan load</button>
+    <button role="tab" type="button" id="dt-rate" aria-controls="dp-rate" aria-selected="false" tabindex="-1" data-i18n="desk_rate">Rate</button>
+    <button role="tab" type="button" id="dt-track" aria-controls="dp-track" aria-selected="false" tabindex="-1" data-i18n="desk_track">Track</button>
+  </div>
+
+  <div class="desk-panel" role="tabpanel" id="dp-deliver" aria-labelledby="dt-deliver">
+    <form id="desk-deliver" novalidate>
+      <div class="row2 row2-tight">
+        <div class="field"><label for="dd-from">Sending from</label><select id="dd-from"></select></div>
+        <div class="field"><label for="dd-town">Deliver to (town)</label><input id="dd-town" list="places" placeholder="e.g. Kasal" autocomplete="off" required></div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" data-i18n="check_btn">Check</button>
+    </form>
+    <div class="deliver-out" id="dd-out" aria-live="polite"></div>
+    <p class="desk-note"><span class="sample">Sample: hub list</span></p>
+  </div>
+
+  <div class="desk-panel" role="tabpanel" id="dp-plan" aria-labelledby="dt-plan" hidden>
+    <form id="desk-plan" novalidate>
+      <div class="row2 row2-tight">
+        <div class="field"><label for="dl-pkg">What are you sending?</label><select id="dl-pkg"></select></div>
+        <div class="field"><label for="dl-qty">How many?</label><input id="dl-qty" type="number" min="1" max="400" value="20" inputmode="numeric"></div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" data-i18n="plan_btn">Plan load</button>
+    </form>
+    <div class="deliver-out" id="dl-out" aria-live="polite"></div>
+  </div>
+
+  <div class="desk-panel" role="tabpanel" id="dp-rate" aria-labelledby="dt-rate" hidden>
+    <form id="desk-rate" novalidate>
+      <div class="row2 row2-tight">
+        <div class="field"><label for="dr-from">From</label><input id="dr-from" list="places" required autocomplete="off"></div>
+        <div class="field"><label for="dr-to">To</label><input id="dr-to" list="places" required autocomplete="off"></div>
+      </div>
+      <div class="row2 row2-tight">
+        <div class="field"><label for="dr-goods">Goods</label><input id="dr-goods" placeholder="e.g. paint in pails"></div>
+        <div class="field"><label for="dr-kg">Weight (kg)</label><input id="dr-kg" type="number" min="1" inputmode="numeric"></div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit"><span data-i18n="send_wa">Send on WhatsApp</span></button>
+    </form>
+    <p class="desk-note">We reply with a rate on WhatsApp during office hours. Regular lanes? Ask for a <a href="tools.html#rate">contract rate</a>.</p>
+  </div>
+
+  <div class="desk-panel" role="tabpanel" id="dp-track" aria-labelledby="dt-track" hidden>
+    <form id="desk-track" action="tracking.html" method="get">
+      <div class="row2 row2-tight">
+        <div class="field"><label for="dk-branch" data-i18n="track_branch">Branch code</label><input id="dk-branch" name="branch" maxlength="10" placeholder="e.g. BHW" autocomplete="off"></div>
+        <div class="field"><label for="dk-lr" data-i18n="track_lr">LR number</label><input id="dk-lr" name="lr" maxlength="15" inputmode="numeric" placeholder="e.g. 245831" required autocomplete="off"></div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" data-i18n="track_btn">Track</button>
+    </form>
+  </div>
+  <datalist id="places"></datalist>
+</div>
