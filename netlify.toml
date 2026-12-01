@@ -7,6 +7,8 @@
 [build.environment]
   NODE_VERSION = "20"
   PYTHON_VERSION = "3.11"
+  # MONGODB_DB is just the database name ("rrpl"), which appears throughout the code; it is not a secret.
+  SECRETS_SCAN_OMIT_KEYS = "MONGODB_DB"
 
 [functions]
   directory = "netlify/functions"
