@@ -942,3 +942,9 @@ body { padding-bottom: 0; }
 .pl-empty { grid-column: 1 / -1; padding: 40px; display: grid; gap: 10px; justify-items: start; }
 .pl-empty h3 { font-size: 26px; }
 .pl-empty p { color: var(--muted); max-width: 60ch; }
+
+/* Netlify's free plan pins a "Powered by Netlify" badge to the bottom-right corner (about 56px tall),
+   so Ask RRPL sits above it. If the badge is switched off on a paid plan, these can go back to 18px / 82px. */
+.chat-fab { bottom: 84px; }
+.chat-panel { bottom: 148px; height: min(600px, calc(100vh - 180px)); }
+@media (max-width: 520px) { .chat-panel { bottom: 144px; } }

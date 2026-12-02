@@ -58,7 +58,8 @@ export const SECTIONS = [
       { k: "showSampleNotes", label: "Show yellow Sample tags on figures still to confirm", type: "bool" }
     ],
     target: ["C", "settings"], merge: "root",
-    toSite: function (v) { return { whatsappNumber: v.whatsappNumber || null, showSampleNotes: !!v.showSampleNotes }; },
+    /* An empty number in the admin keeps the one in config.js rather than switching WhatsApp off. */
+    toSite: function (v) { var o = { showSampleNotes: !!v.showSampleNotes }; if (v.whatsappNumber) o.whatsappNumber = v.whatsappNumber; return o; },
     fromSite: function (D, T, C) { return { whatsappNumber: (C && C.whatsappNumber) || "", showSampleNotes: !!(C && C.showSampleNotes) }; }
   },
   { key: "contact", group: "Company", title: "Phone, email and hours", kind: "object",
