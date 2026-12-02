@@ -25,6 +25,6 @@ window.RRPL_CONFIG = {
   chatEndpoint: null,
   contentEndpoint: "/api/content",
   chatMissEndpoint: "/api/chat-miss",
-  whatsappNumber: null,
+  whatsappNumber: "919619776999",
   showSampleNotes: true
 };
