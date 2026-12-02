@@ -211,7 +211,7 @@
   function sceneBoxes(now) {
     var Lb = truck.l, Wb = truck.w, Hb = truck.h, cab = cabDims(), out = [];
     var wall = bodyClosed ? { color: "#f4f3fb", alpha: 1, stroke: "#9b98c4" } : { color: "#d9d7f0", alpha: 0.12, stroke: "#cfcdf0", strokeAlpha: 0.7 };
-    out.push({ x0: 0, x1: Lb, y0: -10, y1: 0, z0: -5, z1: Wb + 5, color: "#6d6a99", stroke: "#4a477a", decor: function (fi) {
+    out.push({ x0: 0, x1: Lb, y0: -10, y1: 0, z0: -5, z1: Wb + 5, color: "#9a9aa6", stroke: "#5c5c68", decor: function (fi) {
       if (fi !== 2) return; ctx.strokeStyle = "rgba(255,255,255,.18)"; ctx.lineWidth = 1;
       for (var x = 100; x < Lb; x += 100) { var a = proj([x, 0, 0]), c = proj([x, 0, Wb]); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke(); }
     } });
@@ -231,7 +231,7 @@
       } });
     }
     /* cab */
-    out.push({ x0: -cab.l - 8, x1: -14, y0: -70, y1: cab.top, z0: 0, z1: Wb, color: "#302870", stroke: "#1b1846", decor: function (fi, f, b) {
+    out.push({ x0: -cab.l - 8, x1: -14, y0: -70, y1: cab.top, z0: 0, z1: Wb, color: "#d7232b", stroke: "#7d0f14", decor: function (fi, f, b) {
       var g;
       if (fi === 1) g = [[b.x0, cab.top * 0.5, 12], [b.x0, cab.top * 0.5, Wb - 12], [b.x0, cab.top - 14, Wb - 18], [b.x0, cab.top - 14, 18]];
       else if (fi === 4 || fi === 5) { var z = fi === 4 ? b.z1 : b.z0; g = [[b.x0 + 16, cab.top * 0.5, z], [b.x0 + cab.l * 0.45, cab.top * 0.5, z], [b.x0 + cab.l * 0.45, cab.top - 16, z], [b.x0 + 26, cab.top - 16, z]]; }
@@ -260,7 +260,7 @@
     var pts = [];
     for (var i = 0; i < 20; i++) { var a = i / 20 * Math.PI * 2; pts.push(proj([x + Math.cos(a) * r, -70 - r * 0.15 + Math.sin(a) * r, z])); }
     ctx.beginPath(); pts.forEach(function (p, i) { if (i) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); }); ctx.closePath();
-    ctx.fillStyle = "#121026"; ctx.fill(); ctx.strokeStyle = "#45427a"; ctx.lineWidth = 1.5; ctx.stroke(); ctx.lineWidth = 1;
+    ctx.fillStyle = "#16161c"; ctx.fill(); ctx.strokeStyle = "#a9a9b8"; ctx.lineWidth = 1.5; ctx.stroke(); ctx.lineWidth = 1;
   }
   function draw(now) {
     if (!W || !H) return;
@@ -277,7 +277,7 @@
     if (Lb > 900) axles.push(Lb * 0.82);
     var farZ = B.d[2] > 0 ? 8 : Wb - 8, nearZ = B.d[2] > 0 ? Wb - 8 : 8;
     axles.forEach(function (x) { wheel(x, farZ, r); });
-    drawBox({ x0: -cab.l, x1: Lb - 20, y0: -75, y1: -10, z0: 30, z1: Wb - 30, color: "#24214f", stroke: "#14123a" });
+    drawBox({ x0: -cab.l, x1: Lb - 20, y0: -75, y1: -10, z0: 30, z1: Wb - 30, color: "#4a4a55", stroke: "#26262e" });
     axles.forEach(function (x) { wheel(x, nearZ, r); });
     order(sceneBoxes(now)).forEach(drawBox);
     if (anim) requestAnimationFrame(draw);
